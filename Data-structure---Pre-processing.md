@@ -1,45 +1,45 @@
 # raw_reads
 ## M
-Individuals (M_Pop_Colony_Individual_(R1/R2).fastq)
+- Individuals (M_Pop_Colony_Individual_(R1/R2).fastq)
 ## P
-Individuals (P_Pop_Colony_Individual_(R1/R2).fastq)
+- Individuals (P_Pop_Colony_Individual_(R1/R2).fastq)
 
 ----------------
 # trimmed_reads
 ## M
-- Individuals
-- ref_M_genome
+- Individuals (M_Pop_Colony_Individual_trimmed_(f/r/c/...).fastq)
+- ref_M_genome.fasta
 - indexed_genome
 ## P
-- Individuals
-- ref_P_genome
+- Individuals (P_Pop_Colony_Individual_trimmed_(f/r/c/...).fastq)
+- ref_P_genome.fasta
 - indexed_P_genome
 
 ----------------
 # aligned_reads
 ## M
-raw_alignment
+- M_raw_alignment.bam
 ## P
-raw_alignment
+- P_raw_alignment.bam
 
 ----------------
 # marked_duplicates_reads
 ## M
-marked_alignment
+- M_marked_alignment.bam
 ## P
-marked_alignment
+- P_marked_alignment
 
 
 ----------------
 # realigned_indels_reads
 ## M
-realigned_alignment
+- M_realigned_alignment
 ## P
-realigned_alignment
+- P_realigned_alignment
 
 ----------------
 # output_alignment
 ## M
-out_alignment
+- M_out_alignment
 ## P
-out_alignment
+- P_out_alignment
